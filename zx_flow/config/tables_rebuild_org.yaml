@@ -1,0 +1,6 @@
+# Tables to query from DB for org-type rebuild.
+# List the N tables that should be queried by report_code.
+
+tables:
+  - sdk_tpqr_document
+  # Add more table names below as needed

@@ -1,0 +1,6 @@
+# Tables to query from DB for zxj-type rebuild.
+# List the N tables that should be queried by report_code.
+
+tables:
+  - I_R_MESSAGEHEADER
+  # Add more table names below as needed

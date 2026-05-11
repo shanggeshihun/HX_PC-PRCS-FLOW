@@ -1,0 +1,6 @@
+# Tables to return after org-type parse (M tables).
+# List specific tables to filter output; leave empty to return all.
+
+tables:
+  - sdk_tpqr_document
+  # Add more table names below as needed

@@ -1,0 +1,6 @@
+# Tables to return after zxj-type parse (M tables).
+# List specific tables to filter output; leave empty to return all.
+
+tables:
+  - I_R_MESSAGEHEADER
+  # Add more table names below as needed

@@ -1,0 +1,13 @@
+# Database connection configuration
+
+source:
+  host: rm-bp120oyj6da64rs204o.mysql.rds.aliyuncs.com
+  port: 3306
+  user: hx_aliyun_u2
+  password: "YEsTzN5Q"
+  database: hxzx_1q_org
+  charset: utf8mb4
+  pool:
+    pool_size: 5
+    max_overflow: 10
+    pool_recycle: 3600
